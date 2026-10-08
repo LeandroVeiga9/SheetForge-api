@@ -1,16 +1,23 @@
 # Be sure to restart your server when you modify this file.
 
-# Avoid CORS issues when API is called from the frontend app.
-# Handle Cross-Origin Resource Sharing (CORS) in order to accept cross-origin Ajax requests.
-
-# Read more: https://github.com/cyu/rack-cors
-
-# Rails.application.config.middleware.insert_before 0, Rack::Cors do
-#   allow do
-#     origins "example.com"
+# Handle Cross-Origin Resource Sharing (CORS) para que o app (Expo/React Native)
+# consiga chamar a API. Requests do app nativo não enviam cabeçalho Origin, mas
+# o CORS é necessário para a versão web do Expo e para ferramentas de dev.
 #
-#     resource "*",
-#       headers: :any,
-#       methods: [:get, :post, :put, :patch, :delete, :options, :head]
-#   end
-# end
+# Em desenvolvimento liberamos qualquer origem para simplificar. Em produção,
+# defina a env CORS_ORIGINS (lista separada por vírgula) com os domínios permitidos.
+
+Rails.application.config.middleware.insert_before 0, Rack::Cors do
+  allow do
+    if Rails.env.development? || Rails.env.test?
+      origins "*"
+    else
+      origins ENV.fetch("CORS_ORIGINS", "").split(",").map(&:strip)
+    end
+
+    resource "*",
+      headers: :any,
+      expose: %w[Authorization],
+      methods: %i[get post put patch delete options head]
+  end
+end
