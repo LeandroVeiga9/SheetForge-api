@@ -1,0 +1,551 @@
+[
+  {
+    "name": "Aasimar",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "cha",
+        "bonus": 2
+      }
+    ],
+    "languages": [
+      "Common",
+      "Celestial"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Celestial Resistance",
+        "description": "You have resistance to necrotic damage and radiant damage"
+      },
+      {
+        "name": "Healing Hands",
+        "description": "As an action you can touch a creature and cause it to regain a number of hit points equal to your level. Once you use this Race Trait, you can't use it again until you finish a long rest."
+      },
+      {
+        "name": "Light Bearer",
+        "description": "You know the light cantrip. Charisma is your spellcasting ability for it."
+      }
+    ],
+    "subraces": [
+      {
+        "name": "Protector Aasimar",
+        "ability_bonuses": [
+          {
+            "ability": "wis",
+            "bonus": 1
+          }
+        ],
+        "traits": [
+          {
+            "name": "Radiant Soul",
+            "description": "Starting at 3rd Level, you can use your action to unleash the divine energy within yourself, causing your eyes to glimmer and two luminous, incorporeal wings to sprout from your back. Your transformation lasts for 1 minute or until you end it as a bonus action. During it, you have a flying speed of 30 feet, and once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra radiant damage equals your level. Once you use this Race Trait, you can't use it again until you finish a long rest"
+          }
+        ]
+      },
+      {
+        "name": "Scourge Aasimar",
+        "ability_bonuses": [
+          {
+            "ability": "con",
+            "bonus": 1
+          }
+        ],
+        "traits": [
+          {
+            "name": "Radiant Consumption",
+            "description": "Starting at 3rd level, you can use your action to unleash the divine energy within yourself, causing a searing light to radiate from you, pour out your eyes and mouth, and threaten to char you. Your transformation lasts for 1 minute or until you end it as a bonus action. During it, you shed bright light in a 10-foot radius and dim light for an additional 10 feet, and at the end of each of your turns, you and each creature within 10 feet of you take radiant damage equal to half your level (rounded up). In addition, once on each of your turns, you can deal extra radiant damage to one target when you deal damage to it with an attack or a spell. The extra radiant damage equals your level. Once you use this Race Trait, you can't use it again until you finish a long rest"
+          }
+        ]
+      },
+      {
+        "name": "Fallen Aasimar",
+        "ability_bonuses": [
+          {
+            "ability": "str",
+            "bonus": 1
+          }
+        ],
+        "traits": [
+          {
+            "name": "Necrotic Shroud",
+            "description": "Starting at 3rd level, you can use your action to unlease the divine energy within yourself, causing your eyes to turn into pools of darkness and two skeletal ghostly, flightless wings to sprout from your back. The instant you transform, other creatures within 10 feet of you that can see you must each succeed on a Charisma saving throw (DC 8 + your proficiency bonus + your Charisma modifier) or become frightened of you until the end of your next turn. Your transformation lasts for 1 minute or until you end it as a bonus action. During it, once on each of your turns, you can deal extra necrotic damage to one target when you deal damage to it with an attack or a spell. The extra necrotic damage equals your level. Once you use this Race Trait, you can't use it again until you finish a long rest."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Firbolg",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "wis",
+        "bonus": 2
+      },
+      {
+        "ability": "str",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Elvish",
+      "Giant"
+    ],
+    "traits": [
+      {
+        "name": "Firbolg Magic",
+        "description": "You can cast detect magic and disguise self with this Race Trait, using Wisdom as your spellcasting ability for them. Once you cast either spell, you can't cast it again with this Race Trait until you finish a short or long rest. When you use this version of disguise self, you can seem up to 3 feet shorter than normal, allowing you to more easily blend in with humans and elves"
+      },
+      {
+        "name": "Hidden Step",
+        "description": "As a bonus action, you can magically turn invisible until the start of your next turn or until you attack, make a damage roll, or force someone to make a saving throw. Once you use this Race Trait, you can't use it again until you finish a short or long rest"
+      },
+      {
+        "name": "Powerful Build",
+        "description": "You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift"
+      },
+      {
+        "name": "Speech of Beast and Leaf",
+        "description": "You have the ability to communicate in a limited manner with beasts and plants. They can understand the meaning of your words, though you have no special ability to understand them in return. You have advantage on all Charisma checks you make to influence them"
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Goliath",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "str",
+        "bonus": 2
+      },
+      {
+        "ability": "con",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Giant"
+    ],
+    "traits": [
+      {
+        "name": "Natural Athlete",
+        "description": "You have proficiency in the Athletics skill."
+      },
+      {
+        "name": "Stone's Endurance",
+        "description": "You can focus yourself to occasionally shrug off injury. When you take damage, you can use your reaction to roll a d12. Add your Constitution modifier to the number rolled, and reduce the damage by that total. After you use this Race Trait, you can't use it again until you finish a short or long rest"
+      },
+      {
+        "name": "Powerful Build",
+        "description": "You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift"
+      },
+      {
+        "name": "Mountain Born",
+        "description": "You're acclimated to high altitude, including elevations above 20,000 feet. You're also naturally adapted to cold climates, as described in chapter 5 of the Dungeon Master's Guide"
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Kenku",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "dex",
+        "bonus": 2
+      },
+      {
+        "ability": "wis",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Auran"
+    ],
+    "traits": [
+      {
+        "name": "Expert Forgery",
+        "description": "You can duplicate other creatures' handwriting and craftwork. You have advantage on all checks made to produce forgeries or duplicates of existing objects"
+      },
+      {
+        "name": "Kenku Training",
+        "description": "You are proficient in your choice of two of the following skills: Acrobatics, Deception, Stealth, and Sleight of Hand."
+      },
+      {
+        "name": "Mimicry",
+        "description": "You can mimic sounds you have heard, including voices. A creature that hears the sounds you make can tell they are imitations with a successful Wisdom(Insight) check opposed by your Charisma(Deception) check"
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Lizardfolk",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "con",
+        "bonus": 2
+      },
+      {
+        "ability": "wis",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "traits": [
+      {
+        "name": "Speed",
+        "description": "Your VGM walking speed is 30 feet, and you have a swimming speed of 30 feet"
+      },
+      {
+        "name": "Bite",
+        "description": "Your fanged maw is a natural weapon which you can use to make unarmed strikes. If you hit with it, you deal piercing damage equal to 1d6 + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike"
+      },
+      {
+        "name": "Cunning Artisan",
+        "description": "As part of a short rest, you can harvest bone and hide from a slain beast, construct, dragon, monstrosity, or plant creature of size Small or larger to create one of the following items:a shield, a club, a javelin, or 1d4 darts or blowgun needles. To use this Race Trait, you need a blade, such as a dagger, or appropriate artisan's tools, such as a leatherworker's tools"
+      },
+      {
+        "name": "Hold Breath",
+        "description": "You can hold your breath for up to 15 minutes at a time"
+      },
+      {
+        "name": "Hunter's Lore",
+        "description": "You can proficiency with two of the following skills of your choice: Animal Handling, Nature, Perception, Stealth, and Survival"
+      },
+      {
+        "name": "Natural Armor",
+        "description": "You have tough, scaly skin. When you aren't wearing armor, your AC is 13 + your Dexterity modifier. You can use your natural armor to determine your AC if the armor you wear would leave you with a lower AC. A shield's benefits apply as normal while you use your natural armor"
+      },
+      {
+        "name": "Hungry Jaws",
+        "description": "In battle, you can throw yourself into a vicious feeding frenzy. As a bonus action, you can make a special attack with your bite. If the attack hits, it deals its normal damage, and you gain temporary hit points (minimum of 1) equal to your Constitution modifier, and you can't use this trait again until you finish a short or long rest"
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Tabaxi",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "dex",
+        "bonus": 2
+      },
+      {
+        "ability": "cha",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Feline Agility",
+        "description": "When you move on your turn in combat, you can double your speed until the end of the turn. Once you use this Race Trait, you can't use it again until you move O feet on one of your turns."
+      },
+      {
+        "name": "Cat's Claws",
+        "description": "Because of your claws, you have a climbing speed of 20 feet. In addition, your claws are natural weapons, which you can use to make unarmed strikes. If you hit with them, you deal slashing damage equal to 1d4 + your Strength modifier, instead of the bludgeoning damage normal for an unarmed strike."
+      },
+      {
+        "name": "Cat's Talent",
+        "description": "You have proficiency in the Perception and Stealth skills."
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Triton",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "str",
+        "bonus": 1
+      },
+      {
+        "ability": "con",
+        "bonus": 1
+      },
+      {
+        "ability": "cha",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Primordial"
+    ],
+    "traits": [
+      {
+        "name": "Amphibious",
+        "description": "You can breathe air and water."
+      },
+      {
+        "name": "Control Air and Water",
+        "description": "A child of the sea, you can call on the magic of elemental air and water. You can cast fog cloud with this Race Trait. Starting at 3rd level, you can cast gust of wind with it, and starting at 5th level, you can also cast wall of water with it. Once you cast a spell with this Race Trait, you can't do so again until you finish a long rest. Charisma is your spellcasting ability for these spells. Spell save DC %1.|8+Proficiency_Bonus+CHA"
+      },
+      {
+        "name": "Emissary of the Sea",
+        "description": "Aquatic beasts have an extraordinary affinity with your people. You can communicate simple ideas with beasts that can breathe water. They can understand the meaning of your words, though you have no special ability to understand them in return."
+      },
+      {
+        "name": "Guardians of the Depths",
+        "description": "Adapted to even the most extreme ocean depths, you have resistance to cold damage, and you ignore any of the drawbacks caused by a deep, underwater environment."
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Bugbear",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "str",
+        "bonus": 2
+      },
+      {
+        "ability": "dex",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Long-Limbed",
+        "description": "When you make a melee attack on your turn, your reach for it is 5 feet greater than normal."
+      },
+      {
+        "name": "Powerful Build",
+        "description": "You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift"
+      },
+      {
+        "name": "Sneaky",
+        "description": "You are proficient in the Stealth skill."
+      },
+      {
+        "name": "Surprise Attack",
+        "description": "If you surprise a creature and hit it with an attack on your first turn in combat, the attack deals an extra 2d6 damage to it. You can use this Race Trait only once per combat."
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Goblin",
+    "size": "S",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "dex",
+        "bonus": 2
+      },
+      {
+        "ability": "con",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Fury of the Small",
+        "description": "When you damage a creature with an attack or a spell and the creature's size is medium or larger, you can cause the attack or spell to deal extra damage to the creature. The extra damage equals %1. Once you use this Race Trait, you can't use it again until you finish a short or long rest.|TL"
+      },
+      {
+        "name": "Nimble Escape",
+        "description": "You can take the Disengage or Hide action as a bonus action on each of your turns."
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Hobgoblin",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "con",
+        "bonus": 2
+      },
+      {
+        "ability": "int",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Goblin"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Martial Training",
+        "description": "You are proficient with two martial weapons of your choice and with light armor."
+      },
+      {
+        "name": "Saving Face",
+        "description": "If you miss with an attack roll or fail an ability check or a saving throw, you can gain a bonus to the roll equal to the number of allies you can see within 30 feet of you (maximum bonus of +5). Once you use this Race Trait, you can't use it again until you finish a short or long rest."
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Kobold",
+    "size": "S",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "dex",
+        "bonus": 2
+      },
+      {
+        "ability": "str",
+        "bonus": -2
+      }
+    ],
+    "languages": [
+      "Common",
+      "Draconic"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Grovel Cower and Beg",
+        "description": "As an action on your turn, you can cower pathetically to distract nearby foes. Until the end of your next turn, your allies gain advantage on attack rolls against enemies within 10 feet of you that can see you. Once you use this Race Trait, you can't use it again until you finish a short or long rest."
+      },
+      {
+        "name": "Pack Tactics",
+        "description": "You have advantage on an attack roll against a creature if at least one of your allies is within 5 feet of the creature and the ally isn't incapacitated."
+      },
+      {
+        "name": "Sunlight Sensitivity",
+        "description": "You have disadvantage on attack rolls and on Wisdom (Perception) checks that rely on sight when you, the target of your attack, or whatever you are trying to perceive is in direct sunlight."
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Orc",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "str",
+        "bonus": 2
+      },
+      {
+        "ability": "con",
+        "bonus": 1
+      },
+      {
+        "ability": "int",
+        "bonus": -2
+      }
+    ],
+    "languages": [
+      "Common",
+      "Orc"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Aggressive",
+        "description": "As a bonus action, you can move up to your speed toward an enemy of your choice that you can see or hear. You must end this move closer to the enemy than you started."
+      },
+      {
+        "name": "Menacing",
+        "description": "You are trained in the Intimidation skill."
+      },
+      {
+        "name": "Powerful Build",
+        "description": "You count as one size larger when determining your carrying capacity and the weight you can push, drag, or lift"
+      }
+    ],
+    "subraces": []
+  },
+  {
+    "name": "Yuan-Ti Pureblood",
+    "size": "M",
+    "speed": 30,
+    "ability_bonuses": [
+      {
+        "ability": "cha",
+        "bonus": 2
+      },
+      {
+        "ability": "int",
+        "bonus": 1
+      }
+    ],
+    "languages": [
+      "Common",
+      "Abyssal",
+      "Draconic"
+    ],
+    "traits": [
+      {
+        "name": "Darkvision",
+        "description": "You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray."
+      },
+      {
+        "name": "Innate Spellcasting",
+        "description": "You know the poison spray cantrip. You can cast animal friendship an unlimited number of times with this Race Trait, but you can target only snakes with it. Starting at 3rd level, you can also cast suggestion with this Race Trait. Once you cast it, you can't do so again until you finish a long rest. Charisma is your spellcasting ability for these spells. Spell save DC %1.|8+Proficiency_Bonus+CHA"
+      },
+      {
+        "name": "Masic Resistance",
+        "description": "You have advantage on saving throws against spells and other magical effects."
+      },
+      {
+        "name": "Poison Immunity",
+        "description": "You are immune to poison damage and the poisoned condition"
+      }
+    ],
+    "subraces": []
+  }
+]

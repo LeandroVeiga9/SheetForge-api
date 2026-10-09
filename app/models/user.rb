@@ -2,6 +2,7 @@ class User < ApplicationRecord
   has_secure_password
 
   has_many :refresh_tokens, dependent: :destroy
+  has_many :characters, dependent: :destroy
 
   EMAIL_REGEX = /\A[^\s@]+@[^\s@]+\.[^\s@]+\z/
 

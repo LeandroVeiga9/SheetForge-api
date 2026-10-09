@@ -1,0 +1,830 @@
+[
+  {
+    "name": "Acolyte",
+    "skills": [
+      "Insight",
+      "Religion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Serviu em um templo, dedicando a vida a uma divindade e aos seus ritos.",
+    "reference": "PHB",
+    "page": "127"
+  },
+  {
+    "name": "Anthropologist",
+    "skills": [
+      "Insight",
+      "Religion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Viajou estudando povos e culturas, aprendendo seus costumes e línguas.",
+    "reference": "Tomb of Annihilation",
+    "page": "191"
+  },
+  {
+    "name": "Archaeologist",
+    "skills": [
+      "History",
+      "Survival"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Explorou ruínas e sítios antigos em busca de relíquias e conhecimento perdido.",
+    "reference": "Tomb of Annihilation",
+    "page": "192"
+  },
+  {
+    "name": "Black Fist Double Agent",
+    "skills": [
+      "Deception",
+      "Insight"
+    ],
+    "proficiencies": [
+      "Disguise Kit"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Agiu como agente duplo, servindo a dois senhores e vivendo de segredos.",
+    "reference": "CoStrahd",
+    "page": ""
+  },
+  {
+    "name": "Caravan Specialist",
+    "skills": [
+      "Animal Handling",
+      "Survival"
+    ],
+    "proficiencies": [
+      "Land Vehicles"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Guiou caravanas por longas rotas, conhecendo estradas, perigos e mercados.",
+    "reference": "Elemental Evil",
+    "page": ""
+  },
+  {
+    "name": "Charlatan",
+    "skills": [
+      "Deception",
+      "Sleight of Hand"
+    ],
+    "proficiencies": [
+      "Disguise Kit",
+      "Forgery Kit"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Vive de golpes e disfarces, convencendo os outros a ver o que você quer.",
+    "reference": "PHB",
+    "page": "128"
+  },
+  {
+    "name": "City Watch",
+    "skills": [
+      "Athletics",
+      "Insight"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Patrulhou as ruas de uma cidade, mantendo a ordem e protegendo seus habitantes.",
+    "reference": "SCAG",
+    "page": "145"
+  },
+  {
+    "name": "Clan Crafter",
+    "skills": [
+      "History",
+      "Insight"
+    ],
+    "proficiencies": [
+      "Artisan's Tools"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Cresceu entre artesãos de um clã, dominando um ofício transmitido por gerações.",
+    "reference": "SCAG",
+    "page": "145"
+  },
+  {
+    "name": "Cloistered Scholar",
+    "skills": [
+      "History"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Passou anos recluso em uma biblioteca ou academia, dedicado ao estudo.",
+    "reference": "SCAG",
+    "page": "146"
+  },
+  {
+    "name": "Cormanthor Refugee",
+    "skills": [
+      "Survival",
+      "Nature"
+    ],
+    "proficiencies": [
+      "Artisan's Tools"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Fugiu de sua terra natal na floresta, carregando as marcas do exílio.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Courtier",
+    "skills": [
+      "Insight",
+      "Persuasion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Circulou pelos corredores do poder, dominando a etiqueta e a política da corte.",
+    "reference": "SCAG",
+    "page": "146"
+  },
+  {
+    "name": "Criminal",
+    "skills": [
+      "Deception",
+      "Stealth"
+    ],
+    "proficiencies": [
+      "Thieves' Tools",
+      "Gaming Set"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Viveu à margem da lei, com contatos no submundo e talento para o ilícito.",
+    "reference": "PHB",
+    "page": "129"
+  },
+  {
+    "name": "Dissenter (Initiate / Vizier)",
+    "skills": [],
+    "proficiencies": [],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Rompeu com uma fé ou facção, carregando crenças que outros rejeitam.",
+    "reference": "Plane of Amonkhet",
+    "page": "11"
+  },
+  {
+    "name": "Dragon Casualty",
+    "skills": [
+      "Survival",
+      "Intimidation"
+    ],
+    "proficiencies": [
+      "Artisan's Tools (based on your Origin)"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Sobreviveu ao ataque de um dragão, marcado para sempre pela experiência.",
+    "reference": "CoStrahd",
+    "page": ""
+  },
+  {
+    "name": "Earthspur Miner",
+    "skills": [
+      "Athletics",
+      "Survival"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Trabalhou nas minas das montanhas, acostumado ao escuro e ao trabalho duro.",
+    "reference": "Elemental Evil",
+    "page": ""
+  },
+  {
+    "name": "Entertainer",
+    "skills": [
+      "Acrobatics",
+      "Performance"
+    ],
+    "proficiencies": [
+      "Disguise Kit",
+      "Musical Instrument"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Vive do palco, encantando plateias com arte, música ou atuação.",
+    "reference": "PHB",
+    "page": "130"
+  },
+  {
+    "name": "Faction Agent",
+    "skills": [
+      "Insight"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Serve a uma organização, cumprindo missões em nome dos ideais dela.",
+    "reference": "SCAG",
+    "page": "147"
+  },
+  {
+    "name": "Far Traveler",
+    "skills": [
+      "Insight",
+      "Perception"
+    ],
+    "proficiencies": [
+      "Musical Instrument"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Vem de uma terra distante e exótica, com costumes estranhos aos locais.",
+    "reference": "SCAG",
+    "page": "148"
+  },
+  {
+    "name": "Folk Hero",
+    "skills": [
+      "Animal Handling",
+      "Survival"
+    ],
+    "proficiencies": [
+      "Artisan's Tools",
+      "Land Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Ergueu-se do povo comum para enfrentar uma ameaça, tornando-se querido por muitos.",
+    "reference": "PHB",
+    "page": "131"
+  },
+  {
+    "name": "Gate Urchin",
+    "skills": [
+      "Deception",
+      "Sleight of Hand"
+    ],
+    "proficiencies": [
+      "Thieves' Tools",
+      "Musical Instrument"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Cresceu nas ruas junto aos portões da cidade, aprendendo a sobreviver sozinho.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Gladiator",
+    "skills": [
+      "Acrobatics",
+      "Performance"
+    ],
+    "proficiencies": [
+      "Disguise Kit",
+      "Unusual Weapon"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Lutou na arena para o entretenimento das multidões, conquistando fama no combate.",
+    "reference": "PHB",
+    "page": "130"
+  },
+  {
+    "name": "Guild Artisan",
+    "skills": [
+      "Insight",
+      "Persuasion"
+    ],
+    "proficiencies": [
+      "Artisan's Tools"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Membro de uma guilda de ofício, com reputação e conexões no comércio.",
+    "reference": "PHB",
+    "page": "132"
+  },
+  {
+    "name": "Guild Merchant",
+    "skills": [
+      "Insight",
+      "Persuasion"
+    ],
+    "proficiencies": [
+      "Navigator's Tools"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Negociante de uma guilda mercantil, versado em rotas, preços e contratos.",
+    "reference": "PHB",
+    "page": "132"
+  },
+  {
+    "name": "Harborfolk",
+    "skills": [
+      "Athletics",
+      "Sleight of Hand"
+    ],
+    "proficiencies": [
+      "Gaming Set",
+      "Water Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Cresceu entre docas e barcos, íntimo da vida do porto e do mar.",
+    "reference": "Elemental Evil",
+    "page": ""
+  },
+  {
+    "name": "Haunted One",
+    "skills": [],
+    "proficiencies": [],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Carrega um terror do passado que o assombra e o impulsiona adiante.",
+    "reference": "Curse of Strahd",
+    "page": "209"
+  },
+  {
+    "name": "Heretic",
+    "skills": [
+      "Deception",
+      "Religion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Abraçou crenças proibidas, perseguido por desafiar a ortodoxia.",
+    "reference": "Ruins of Mezro",
+    "page": "28"
+  },
+  {
+    "name": "Hermit",
+    "skills": [
+      "Medicine",
+      "Religion"
+    ],
+    "proficiencies": [
+      "Herbalism Kit"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Viveu isolado por anos, buscando introspecção e uma verdade pessoal.",
+    "reference": "PHB",
+    "page": "134"
+  },
+  {
+    "name": "Hillsfar Merchant",
+    "skills": [
+      "Insight",
+      "Persuasion"
+    ],
+    "proficiencies": [
+      "Land Vehicles & Water Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Comerciante de Hillsfar, acostumado a negociar sob regras rígidas.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Hillsfar Smuggler",
+    "skills": [
+      "Stealth",
+      "Perception"
+    ],
+    "proficiencies": [
+      "Forgery Kit"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Contrabandeava mercadorias proibidas, driblando a vigilância das autoridades.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Inheritor",
+    "skills": [
+      "Survival"
+    ],
+    "proficiencies": [
+      "Gaming Set",
+      "Musical Instrument"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Herdou um objeto ou legado misterioso, cujo verdadeiro valor ainda desvenda.",
+    "reference": "SCAG",
+    "page": "150"
+  },
+  {
+    "name": "Initiate",
+    "skills": [
+      "Athletics",
+      "Intimidation"
+    ],
+    "proficiencies": [
+      "Gaming Set",
+      "Land Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Foi iniciado em uma ordem ou tradição, apenas começando sua jornada nela.",
+    "reference": "Plane of Amonkhet",
+    "page": "8"
+  },
+  {
+    "name": "Inquisitor",
+    "skills": [
+      "Investigation",
+      "Religion"
+    ],
+    "proficiencies": [
+      "Thieves' Tools",
+      "Artisan's Tools"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Caçava heresias e ameaças ocultas em nome de uma fé ou instituição.",
+    "reference": "Plane of Innistrad",
+    "page": "12"
+  },
+  {
+    "name": "Investigator",
+    "skills": [
+      "Insight",
+      "Investigation"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Desvenda crimes e mistérios, atento a detalhes que escapam aos outros.",
+    "reference": "SCAG",
+    "page": "145"
+  },
+  {
+    "name": "Iron Route Bandit",
+    "skills": [
+      "Stealth",
+      "Animal Handling"
+    ],
+    "proficiencies": [
+      "Gaming Set",
+      "Land Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Assaltava viajantes na Rota de Ferro, vivendo do que tomava à força.",
+    "reference": "CoStrahd",
+    "page": ""
+  },
+  {
+    "name": "Knight",
+    "skills": [
+      "History",
+      "Persuasion"
+    ],
+    "proficiencies": [
+      "Gaming Set"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Cavaleiro juramentado, vinculado a um código de honra e a um senhor.",
+    "reference": "PHB",
+    "page": "135"
+  },
+  {
+    "name": "Knight of the Order",
+    "skills": [
+      "Persuasion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Membro de uma ordem de cavalaria, defensor de seus ideais e irmãos de armas.",
+    "reference": "SCAG",
+    "page": "151"
+  },
+  {
+    "name": "Mercenary Veteran",
+    "skills": [
+      "Athletics",
+      "Persuasion"
+    ],
+    "proficiencies": [
+      "Gaming Set",
+      "Land Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Lutou por pagamento em muitos conflitos, veterano endurecido pela guerra.",
+    "reference": "SCAG",
+    "page": "152"
+  },
+  {
+    "name": "Mulmaster Aristocrat",
+    "skills": [
+      "Deception",
+      "Performance"
+    ],
+    "proficiencies": [
+      "Artisan's Tools",
+      "Musical Instrument"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Nobre de Mulmaster, acostumado a privilégios e às intrigas da elite.",
+    "reference": "Elemental Evil",
+    "page": ""
+  },
+  {
+    "name": "Noble",
+    "skills": [
+      "History",
+      "Persuasion"
+    ],
+    "proficiencies": [
+      "Gaming Set"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Nasceu em uma família de prestígio, criado entre riqueza, títulos e deveres.",
+    "reference": "PHB",
+    "page": "135"
+  },
+  {
+    "name": "Outlander",
+    "skills": [
+      "Athletics",
+      "Survival"
+    ],
+    "proficiencies": [
+      "Musical Instrument"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Cresceu nas terras selvagens, longe da civilização e de seus confortos.",
+    "reference": "PHB",
+    "page": "136"
+  },
+  {
+    "name": "Phlan Insurgent",
+    "skills": [
+      "Stealth",
+      "Survival"
+    ],
+    "proficiencies": [
+      "Artisan's Tools",
+      "Land Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Lutou pela libertação de Phlan, parte de uma resistência clandestina.",
+    "reference": "CoStrahd",
+    "page": ""
+  },
+  {
+    "name": "Phlan Refugee",
+    "skills": [
+      "Insight",
+      "Athletics"
+    ],
+    "proficiencies": [
+      "Artisan's Tools"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Fugiu de Phlan em tempos de caos, buscando recomeçar em outro lugar.",
+    "reference": "Elemental Evil",
+    "page": ""
+  },
+  {
+    "name": "Pirate",
+    "skills": [
+      "Athletics",
+      "Perception"
+    ],
+    "proficiencies": [
+      "Navigator's Tools",
+      "Water Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Navegou sob bandeira própria, saqueando e vivendo pela liberdade do mar.",
+    "reference": "PHB",
+    "page": "139"
+  },
+  {
+    "name": "Sage",
+    "skills": [
+      "History",
+      "Arcana"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Dedicou a vida ao saber, acumulando conhecimento sobre o mundo e seus mistérios.",
+    "reference": "PHB",
+    "page": "137"
+  },
+  {
+    "name": "Sailor",
+    "skills": [
+      "Athletics",
+      "Perception"
+    ],
+    "proficiencies": [
+      "Navigator's Tools",
+      "Water Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Passou anos no mar, dominando cordas, velas e as histórias dos portos.",
+    "reference": "PHB",
+    "page": "139"
+  },
+  {
+    "name": "Secret Identity",
+    "skills": [
+      "Deception",
+      "Stealth"
+    ],
+    "proficiencies": [
+      "Disguise Kit",
+      "Forgery Kit"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Vive sob uma identidade oculta, protegendo quem realmente é.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Shade Fanatic",
+    "skills": [
+      "Deception",
+      "Intimidation"
+    ],
+    "proficiencies": [
+      "Forgery Kit"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Devoto fervoroso de uma causa sombria, movido por fé inabalável.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Soldier",
+    "skills": [
+      "Athletics",
+      "Intimidation"
+    ],
+    "proficiencies": [
+      "Gaming Set",
+      "Land Vehicles"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Serviu em um exército, forjado pela disciplina e pelas batalhas vividas.",
+    "reference": "PHB",
+    "page": "140"
+  },
+  {
+    "name": "Spy",
+    "skills": [
+      "Deception",
+      "Stealth"
+    ],
+    "proficiencies": [
+      "Thieves' Tools",
+      "Gaming Set"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Operou nas sombras colhendo segredos, mestre do disfarce e da discrição.",
+    "reference": "PHB",
+    "page": "129"
+  },
+  {
+    "name": "Stojanow Prisoner",
+    "skills": [
+      "Deception",
+      "Perception"
+    ],
+    "proficiencies": [
+      "Thieves' Tools",
+      "Gaming Set"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Esteve preso em Stojanow, marcado pela dureza do cativeiro.",
+    "reference": "CoStrahd",
+    "page": ""
+  },
+  {
+    "name": "Ticklebelly Nomad",
+    "skills": [
+      "Animal Handling",
+      "Survival"
+    ],
+    "proficiencies": [
+      "Herbalism Kit"
+    ],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Vagou com um povo nômade das colinas, longe de qualquer lar fixo.",
+    "reference": "CoStrahd",
+    "page": ""
+  },
+  {
+    "name": "Trade Sheriff",
+    "skills": [
+      "Investigation",
+      "Persuasion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 2,
+    "feature_name": "Contexto",
+    "feature_description": "Fiscalizava o comércio e fazia cumprir acordos, zelando pela ordem mercantil.",
+    "reference": "RoD",
+    "page": ""
+  },
+  {
+    "name": "Urban Bounty Hunter",
+    "skills": [],
+    "proficiencies": [],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Caça foragidos na cidade por recompensa, com contatos nos dois lados da lei.",
+    "reference": "SCAG",
+    "page": "153"
+  },
+  {
+    "name": "Urchin",
+    "skills": [
+      "Stealth",
+      "Sleight of Hand"
+    ],
+    "proficiencies": [
+      "Thieves' Tools",
+      "Disguise Kit"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Cresceu órfão nas ruas, sobrevivendo pela esperteza e pela agilidade.",
+    "reference": "PHB",
+    "page": "141"
+  },
+  {
+    "name": "Uthgardt Tribe Member",
+    "skills": [
+      "Athletics",
+      "Survival"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Membro de uma tribo Uthgardt, orgulhoso das tradições e dos ancestrais.",
+    "reference": "SCAG",
+    "page": "153"
+  },
+  {
+    "name": "Vizier",
+    "skills": [
+      "History",
+      "Religion"
+    ],
+    "proficiencies": [
+      "Artisan's Tools",
+      "Musical Instrument"
+    ],
+    "language_choice_count": 0,
+    "feature_name": "Contexto",
+    "feature_description": "Serviu como conselheiro de um governante, versado em política e segredos de corte.",
+    "reference": "Plane of Amonkhet",
+    "page": "10"
+  },
+  {
+    "name": "Waterdhavian Noble",
+    "skills": [
+      "History",
+      "Persuasion"
+    ],
+    "proficiencies": [],
+    "language_choice_count": 1,
+    "feature_name": "Contexto",
+    "feature_description": "Nobre de Waterdeep, criado entre a opulência e as intrigas da cidade.",
+    "reference": "SCAG",
+    "page": "154"
+  }
+]

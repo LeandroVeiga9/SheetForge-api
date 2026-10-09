@@ -1,0 +1,7 @@
+{
+  "Elf": ["Perception"],
+  "Half-Orc": ["Intimidation"],
+  "Goliath": ["Athletics"],
+  "Tabaxi": ["Perception", "Stealth"],
+  "Bugbear": ["Stealth"]
+}

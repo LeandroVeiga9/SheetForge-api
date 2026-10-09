@@ -16,6 +16,31 @@ Rails.application.routes.draw do
   # Usuário autenticado atual
   get "me", to: "me#show"
 
+  # Dados de regras (somente leitura)
+  resources :races, only: %i[index show]
+  resources :classes, only: %i[index show] do
+    resources :subclasses, only: %i[index show], controller: "subclasses"
+  end
+  resources :spells, only: %i[index show]
+  resources :skills, only: %i[index show]
+  resources :alignments, only: %i[index show]
+  resources :backgrounds, only: %i[index show]
+  resources :feats, only: %i[index show]
+  resources :features, only: %i[index show]
+  resources :equipments, only: %i[index show]
+  resources :languages, only: %i[index]
+  resources :proficiencies, only: %i[index]
+
+  # Personagens do usuário autenticado
+  resources :characters, only: %i[index show create update destroy] do
+    member do
+      # Estado da ficha (Prioridade 2): HP atual/temp, death saves.
+      patch "state", to: "characters#update_state"
+    end
+    # Inventário editável durante a campanha.
+    resources :items, only: %i[create update destroy], controller: "character_items"
+  end
+
   # Defines the root path route ("/")
   # root "posts#index"
 end
