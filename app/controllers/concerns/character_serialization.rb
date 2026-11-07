@@ -26,6 +26,7 @@ module CharacterSerialization
       death_save_successes: c.death_save_successes,
       death_save_failures: c.death_save_failures,
       spell_ids: c.spell_ids,
+      spells: character_spells(c),
       feat_ids: c.feat_ids,
       avatar_url: avatar_url_for(c),
       asi_points_available: c.asi_points_available,
@@ -78,6 +79,31 @@ module CharacterSerialization
       created_at: c.created_at,
       updated_at: c.updated_at
     }
+  end
+
+  # Magias escolhidas do personagem, com dados completos (nome, nível, escola,
+  # descrição, etc.), ordenadas por nível e nome. Inclui truques (nível 0).
+  def character_spells(c)
+    c.spells.includes(:magic_school).order(:level, :name).map do |s|
+      {
+        id: s.id,
+        name: s.name,
+        level: s.level,
+        school: s.magic_school&.name,
+        casting_time: s.casting_time,
+        range: s.range,
+        duration: s.duration,
+        components: {
+          verbal: s.verbal,
+          somatic: s.somatic,
+          material: s.material,
+          material_description: s.material_description
+        },
+        ritual: s.ritual,
+        concentration: s.concentration,
+        description: s.description
+      }
+    end
   end
 
   def character_languages(c)
