@@ -145,14 +145,14 @@ class RulesEngine
 
   # CD e ataque de magia (nil se a classe não conjura).
   def spell_save_dc
-    ability = @character.character_class&.spellcasting_ability
+    ability = @character.spellcasting_ability_key
     return nil if ability.blank?
 
     8 + proficiency_bonus + modifiers.fetch(ability, 0)
   end
 
   def spell_attack_bonus
-    ability = @character.character_class&.spellcasting_ability
+    ability = @character.spellcasting_ability_key
     return nil if ability.blank?
 
     proficiency_bonus + modifiers.fetch(ability, 0)
@@ -220,12 +220,11 @@ class RulesEngine
 
   # Slots de magia do nível atual (ou {} se não houver).
   def spell_slots
-    level_data = @character.character_class&.level_data(@character.level)
-    level_data&.spell_slots || {}
+    @character.casting_spell_slots
   end
 
   def cantrips_known
-    @character.character_class&.level_data(@character.level)&.cantrips_known
+    @character.casting_cantrips_known
   end
 
   # Ataques das armas equipadas. Para cada arma:
@@ -270,6 +269,8 @@ class RulesEngine
       spell_save_dc: spell_save_dc,
       spell_attack_bonus: spell_attack_bonus,
       spell_slots: spell_slots,
+      # Quando os slots recarregam: "short" só no Warlock (Pact Magic), senão "long".
+      spell_slots_recharge: @character.slots_recharge,
       cantrips_known: cantrips_known,
       saving_throws: saving_throws,
       skills: skills,

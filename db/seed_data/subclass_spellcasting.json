@@ -1,0 +1,191 @@
+[
+  {
+    "subclass": "Eldritch Knight",
+    "character_class": "Fighter",
+    "spellcasting": {
+      "ability": "int",
+      "spell_list": "Wizard",
+      "prepared": false,
+      "restricted_schools": [
+        "Abjuration",
+        "Evocation"
+      ],
+      "unrestricted_levels": [
+        3,
+        8,
+        14,
+        20
+      ],
+      "levels": [
+        {
+          "level": 3,
+          "cantrips_known": 2,
+          "spells_known": 3,
+          "slots": {
+            "1": 2
+          }
+        },
+        {
+          "level": 4,
+          "cantrips_known": 2,
+          "spells_known": 4,
+          "slots": {
+            "1": 3
+          }
+        },
+        {
+          "level": 5,
+          "cantrips_known": 2,
+          "spells_known": 4,
+          "slots": {
+            "1": 3
+          }
+        },
+        {
+          "level": 6,
+          "cantrips_known": 2,
+          "spells_known": 4,
+          "slots": {
+            "1": 3
+          }
+        },
+        {
+          "level": 7,
+          "cantrips_known": 2,
+          "spells_known": 5,
+          "slots": {
+            "1": 4,
+            "2": 2
+          }
+        },
+        {
+          "level": 8,
+          "cantrips_known": 2,
+          "spells_known": 6,
+          "slots": {
+            "1": 4,
+            "2": 2
+          }
+        },
+        {
+          "level": 9,
+          "cantrips_known": 2,
+          "spells_known": 6,
+          "slots": {
+            "1": 4,
+            "2": 2
+          }
+        },
+        {
+          "level": 10,
+          "cantrips_known": 3,
+          "spells_known": 7,
+          "slots": {
+            "1": 4,
+            "2": 3
+          }
+        },
+        {
+          "level": 11,
+          "cantrips_known": 3,
+          "spells_known": 8,
+          "slots": {
+            "1": 4,
+            "2": 3
+          }
+        },
+        {
+          "level": 12,
+          "cantrips_known": 3,
+          "spells_known": 8,
+          "slots": {
+            "1": 4,
+            "2": 3
+          }
+        },
+        {
+          "level": 13,
+          "cantrips_known": 3,
+          "spells_known": 9,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          }
+        },
+        {
+          "level": 14,
+          "cantrips_known": 3,
+          "spells_known": 10,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          }
+        },
+        {
+          "level": 15,
+          "cantrips_known": 3,
+          "spells_known": 10,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 2
+          }
+        },
+        {
+          "level": 16,
+          "cantrips_known": 3,
+          "spells_known": 11,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          }
+        },
+        {
+          "level": 17,
+          "cantrips_known": 3,
+          "spells_known": 11,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          }
+        },
+        {
+          "level": 18,
+          "cantrips_known": 3,
+          "spells_known": 11,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 3
+          }
+        },
+        {
+          "level": 19,
+          "cantrips_known": 3,
+          "spells_known": 12,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          }
+        },
+        {
+          "level": 20,
+          "cantrips_known": 3,
+          "spells_known": 13,
+          "slots": {
+            "1": 4,
+            "2": 3,
+            "3": 3,
+            "4": 1
+          }
+        }
+      ]
+    }
+  }
+]

@@ -1,7 +1,7 @@
 class ClassesController < ApplicationController
   # GET /classes
   def index
-    classes = CharacterClass.includes(:character_class_saving_throws, :proficiencies, :subclasses, :class_levels)
+    classes = CharacterClass.includes(:character_class_saving_throws, :proficiencies, :class_levels, subclasses: :features)
                             .order(:name)
     render json: classes.map { |klass| class_json(klass) }
   end
@@ -35,7 +35,18 @@ class ClassesController < ApplicationController
       starting_equipment: klass.class_starting_equipments.includes(:equipment).map { |se|
         { equipment_id: se.equipment_id, name: se.equipment.name, quantity: se.quantity }
       },
-      subclasses: klass.subclasses.map { |s| { id: s.id, name: s.name } }
+      subclasses: klass.subclasses.map { |s|
+        {
+          id: s.id,
+          name: s.name,
+          spellcasting: subclass_spellcasting_json(s),
+          # Subclasse não tem texto próprio; a descrição no app é composta
+          # das suas features (ordenadas por nível).
+          features: s.features.sort_by { |f| [ f.level.to_i, f.name ] }.map { |f|
+            { level: f.level, name: f.name, description: f.description }
+          }
+        }
+      }
     }
   end
 
@@ -59,7 +70,34 @@ class ClassesController < ApplicationController
       ability: klass.spellcasting_ability,
       prepared: SpellcastingRules.prepared?(klass.name),
       half_caster: SpellcastingRules::HALF_CASTERS.include?(klass.name),
+      spell_list_class_id: klass.id,
       levels: levels
+    }
+  end
+
+  # Conjuração concedida por uma subclasse (ex.: Eldritch Knight). Mesmo formato
+  # de spellcasting_json; só lista os níveis em que a subclasse já conjura.
+  # spell_list_class_id = classe de onde saem as magias (ex.: Wizard).
+  # restricted_schools/unrestricted_levels: restrição de escolas (a maioria das
+  # magias deve ser dessas escolas; +1 livre em cada nível de unrestricted_levels).
+  def subclass_spellcasting_json(subclass)
+    return nil unless subclass.spellcaster?
+
+    {
+      ability: subclass.spellcasting_ability,
+      prepared: subclass.spellcasting["prepared"] ? true : false,
+      half_caster: false,
+      spell_list_class_id: subclass.spell_list_class&.id,
+      restricted_schools: subclass.restricted_schools,
+      unrestricted_levels: Array(subclass.spellcasting["unrestricted_levels"]),
+      levels: subclass.spellcasting_levels.map { |r|
+        {
+          level: r["level"],
+          cantrips_known: r["cantrips_known"].to_i,
+          spells_known: r["spells_known"],
+          max_spell_level: subclass.max_spell_level(r["level"])
+        }
+      }
     }
   end
 end

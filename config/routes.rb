@@ -36,6 +36,8 @@ Rails.application.routes.draw do
     member do
       # Estado da ficha (Prioridade 2): HP atual/temp, death saves.
       patch "state", to: "characters#update_state"
+      # Descanso curto/longo: recupera recursos de classe e espaços de magia.
+      post "rest", to: "characters#rest"
     end
     # Inventário editável durante a campanha.
     resources :items, only: %i[create update destroy], controller: "character_items"

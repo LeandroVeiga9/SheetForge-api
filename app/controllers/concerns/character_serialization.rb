@@ -25,6 +25,12 @@ module CharacterSerialization
       temp_hp: c.temp_hp,
       death_save_successes: c.death_save_successes,
       death_save_failures: c.death_save_failures,
+      copper: c.copper,
+      silver: c.silver,
+      gold: c.gold,
+      # Gasto (não o restante): restante = derived máximo − gasto.
+      resources_spent: c.effective_resources_spent,
+      spell_slots_spent: c.effective_spell_slots_spent,
       spell_ids: c.spell_ids,
       spells: character_spells(c),
       feat_ids: c.feat_ids,

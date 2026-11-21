@@ -1,0 +1,71 @@
+[
+  {
+    "character_class": "Wizard",
+    "name": "Bladesinger",
+    "source": "Tasha's Cauldron of Everything",
+    "features": [
+      {
+        "level": 2,
+        "name": "Training in War and Song",
+        "description": "Gain proficiency with light armor, one type of one-handed melee weapon of choice, and the Performance skill."
+      },
+      {
+        "level": 2,
+        "name": "Bladesong",
+        "description": "Activate a magical fighting style that grants a bonus to AC equal to Intelligence modifier, increases walking speed by 10 feet, grants advantage on Dexterity (Acrobatics) checks, and provides a bonus to Constitution saving throws made to maintain concentration. Lasts 1 minute and can be used a number of times equal to proficiency bonus per long rest."
+      },
+      {
+        "level": 6,
+        "name": "Extra Attack",
+        "description": "Attack twice instead of once when taking the Attack action. One attack can be replaced with a cantrip."
+      },
+      {
+        "level": 10,
+        "name": "Song of Defense",
+        "description": "While Bladesong is active, use a reaction and expend a spell slot to reduce incoming damage by five times the spell slot level."
+      },
+      {
+        "level": 14,
+        "name": "Song of Victory",
+        "description": "Add Intelligence modifier to melee weapon attack damage while Bladesong is active."
+      }
+    ]
+  },
+  {
+    "character_class": "Fighter",
+    "name": "Eldritch Knight",
+    "source": "Player's Handbook",
+    "features": [
+      {
+        "level": 3,
+        "name": "Spellcasting",
+        "description": "Learn wizard spells using Intelligence as the spellcasting ability. Most spells must belong to the abjuration or evocation schools, with limited exceptions."
+      },
+      {
+        "level": 3,
+        "name": "Weapon Bond",
+        "description": "Magically bond with up to two weapons. A bonded weapon cannot be disarmed unless incapacitated and can be summoned to the character's hand as a bonus action."
+      },
+      {
+        "level": 7,
+        "name": "War Magic",
+        "description": "When using an action to cast a cantrip, make one weapon attack as a bonus action."
+      },
+      {
+        "level": 10,
+        "name": "Eldritch Strike",
+        "description": "When hitting a creature with a weapon attack, impose disadvantage on its next saving throw against a spell cast by the character before the end of the next turn."
+      },
+      {
+        "level": 15,
+        "name": "Arcane Charge",
+        "description": "When using Action Surge, teleport up to 30 feet to an unoccupied space visible to the character before or after the additional action."
+      },
+      {
+        "level": 18,
+        "name": "Improved War Magic",
+        "description": "When using an action to cast a spell, make one weapon attack as a bonus action."
+      }
+    ]
+  }
+]

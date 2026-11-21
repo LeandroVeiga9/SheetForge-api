@@ -3,7 +3,7 @@ class CharactersController < ApplicationController
   include CharacterSerialization
 
   before_action :authenticate_user!
-  before_action :set_character, only: %i[show update destroy update_state]
+  before_action :set_character, only: %i[show update destroy update_state rest]
 
   # GET /characters
   def index
@@ -47,11 +47,27 @@ class CharactersController < ApplicationController
 
     @character.errors.clear
     @character.send(:state_values_valid)
+    @character.send(:spent_values_valid)
     if @character.errors.empty? && @character.save(validate: false)
       render json: character_json(@character)
     else
       render json: { errors: @character.errors.full_messages }, status: :unprocessable_content
     end
+  end
+
+  # POST /characters/:id/rest   { type: "short" | "long" }
+  # Descanso: recupera recursos de classe e espaços de magia gastos.
+  # - short: recursos com recarga em descanso curto (Ki, Surto de Ação, ...) e,
+  #   no Warlock, os espaços de magia;
+  # - long: tudo.
+  def rest
+    unless @character.take_rest(params[:type])
+      render json: { errors: [ "tipo de descanso inválido (use short ou long)" ] }, status: :unprocessable_content
+      return
+    end
+
+    @character.save!(validate: false)
+    render json: character_json(@character)
   end
 
   # DELETE /characters/:id
@@ -69,9 +85,18 @@ class CharactersController < ApplicationController
     render json: { error: "Personagem não encontrado" }, status: :not_found
   end
 
-  # Params do estado da ficha (HP atual/temp, death saves).
+  # Params do estado da ficha (HP atual/temp, death saves, gasto de recursos e
+  # de espaços de magia). Os gastos chegam como hash { "nome/nível" => inteiro }.
   def state_params
-    params.permit(:current_hp, :temp_hp, :death_save_successes, :death_save_failures)
+    permitted = params.permit(
+      :current_hp, :temp_hp, :death_save_successes, :death_save_failures,
+      :copper, :silver, :gold,
+      resources_spent: {}, spell_slots_spent: {}
+    )
+    %i[resources_spent spell_slots_spent].each do |key|
+      permitted[key] = permitted[key].to_h if permitted.key?(key)
+    end
+    permitted
   end
 
   def character_params

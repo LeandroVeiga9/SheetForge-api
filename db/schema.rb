@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_10_09_211644) do
+ActiveRecord::Schema[8.1].define(version: 2026_11_10_201241) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -222,6 +222,11 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_09_211644) do
     t.integer "temp_hp", default: 0, null: false
     t.integer "death_save_successes", default: 0, null: false
     t.integer "death_save_failures", default: 0, null: false
+    t.jsonb "resources_spent", default: {}, null: false
+    t.jsonb "spell_slots_spent", default: {}, null: false
+    t.integer "copper", default: 0, null: false
+    t.integer "silver", default: 0, null: false
+    t.integer "gold", default: 0, null: false
     t.index ["alignment_id"], name: "index_characters_on_alignment_id"
     t.index ["background_id"], name: "index_characters_on_background_id"
     t.index ["character_class_id"], name: "index_characters_on_character_class_id"
@@ -461,6 +466,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_10_09_211644) do
     t.string "name", null: false
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.jsonb "spellcasting"
     t.index ["character_class_id"], name: "index_subclasses_on_character_class_id"
     t.index ["name"], name: "index_subclasses_on_name", unique: true
   end

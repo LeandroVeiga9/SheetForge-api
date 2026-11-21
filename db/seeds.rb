@@ -249,7 +249,11 @@ ActiveRecord::Base.transaction do
 
     subclass = f["subclass"] ? subclass_by_index[f.dig("subclass", "index")] : nil
 
-    feature = Feature.find_or_initialize_by(name: f["name"], character_class: klass)
+    # A chave inclui a subclasse (igual ao índice único name+classe+subclasse).
+    # Buscar só por nome+classe fazia o SRD "roubar" features homônimas de
+    # subclasses do Xanathar/extras (ex.: Domain Spells, Oath Spells, Channel
+    # Divinity), zerando o subclass_id delas e gerando duplicatas a cada seed.
+    feature = Feature.find_or_initialize_by(name: f["name"], character_class: klass, subclass: subclass)
     feature.description = Array(f["desc"]).join("\n\n")
     feature.level = f["level"]
     feature.subclass = subclass
@@ -292,10 +296,48 @@ ActiveRecord::Base.transaction do
       next
     end
 
-    subclass = Subclass.find_or_initialize_by(name: s["name"])
+    # Casa por nome SEM diferenciar caixa: bancos antigos tinham "DIVINE SOUL"
+    # (corrigido pela migration TitleCaseXanatharNames). Assim o seed nunca
+    # duplica se rodar antes da migration; ele também normaliza o nome.
+    subclass = Subclass.where("lower(name) = ?", s["name"].downcase).first_or_initialize
+    subclass.name = s["name"]
     subclass.character_class = klass
     subclass.save!
     xgte_sub_count += 1
+
+    (s["features"] || []).each do |ft|
+      next if ft["level"].blank?
+
+      feature = Feature.where(character_class: klass, subclass: subclass)
+                       .where("lower(name) = ?", ft["name"].downcase)
+                       .first_or_initialize
+      feature.name = ft["name"]
+      feature.level = ft["level"]
+      feature.description = ft["description"]
+      feature.save!
+      xgte_feat_count += 1
+    end
+  end
+  puts "Xanathar subclasses: #{xgte_sub_count} | features: #{xgte_feat_count}"
+
+  # --- Subclasses extras (Bladesinger, Eldritch Knight) ---
+  # db/seed_data/extra_subclasses.json. A classe é resolvida por NOME
+  # ("character_class"), nunca por id. Cria uma Feature por nível (recebe tudo;
+  # não há escolha). Idempotente: find_or_initialize_by.
+  extra_subclasses = load_json("extra_subclasses.json")
+  extra_sub_count = 0
+  extra_feat_count = 0
+  extra_subclasses.each do |s|
+    klass = CharacterClass.find_by(name: s["character_class"])
+    unless klass
+      puts "  [Extras] classe não encontrada: #{s["character_class"]} (pulando #{s["name"]})"
+      next
+    end
+
+    subclass = Subclass.find_or_initialize_by(name: s["name"])
+    subclass.character_class = klass
+    subclass.save!
+    extra_sub_count += 1
 
     (s["features"] || []).each do |ft|
       next if ft["level"].blank?
@@ -306,10 +348,28 @@ ActiveRecord::Base.transaction do
       feature.level = ft["level"]
       feature.description = ft["description"]
       feature.save!
-      xgte_feat_count += 1
+      extra_feat_count += 1
     end
   end
-  puts "Xanathar subclasses: #{xgte_sub_count} | features: #{xgte_feat_count}"
+  puts "Subclasses extras: #{extra_sub_count} | features: #{extra_feat_count}"
+
+  # --- Conjuração por subclasse (Eldritch Knight) ---
+  # db/seed_data/subclass_spellcasting.json → subclasses.spellcasting (jsonb).
+  # Tabela por nível (truques, magias conhecidas, slots), atributo, lista de
+  # magias de origem e restrição de escolas. Idempotente (sobrescreve o jsonb).
+  subclass_casting_count = 0
+  load_json("subclass_spellcasting.json").each do |entry|
+    klass = CharacterClass.find_by(name: entry["character_class"])
+    subclass = klass && Subclass.find_by(name: entry["subclass"], character_class_id: klass.id)
+    unless subclass
+      puts "  [Conjuração] subclasse não encontrada: #{entry["subclass"]} (pulando)"
+      next
+    end
+
+    subclass.update!(spellcasting: entry["spellcasting"])
+    subclass_casting_count += 1
+  end
+  puts "Subclasses conjuradoras: #{subclass_casting_count}"
 
   # --- Guia de Xanathar: feats (Talentos Raciais) ---
   # Todos têm pré-requisito de RAÇA. O modelo Feat só valida pré-requisito de
